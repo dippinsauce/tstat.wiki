@@ -4,9 +4,12 @@ Welcome to the tstat wiki!
 
 
 # Installation
-Download the latest lite image of raspbian from [Raspberry Pi official site](http://raspberrypi.org)
-Extract image to SD card using appropriate tool for your OS.
-Place SD card in Raspberry Pi and power on.  Check router for new ip address.
+* Download the latest lite image of raspbian from [Raspberry Pi official site](http://raspberrypi.org)
+* Extract image to SD card using appropriate tool for your OS.
+* Place SD card in Raspberry Pi and power on.  Check router for new ip address.
+
+## Side Project
+Create a SD card image of raspbian already setup and ready (Raspbian lite, DHCP, webmin, no GUI). 
 
 
 
